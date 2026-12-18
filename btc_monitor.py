@@ -4,7 +4,7 @@ import pandas as pd
 from datetime import datetime
 
 # ================= 1. 基础配置 =================
-INST_ID = "BTC-USDC"       # 监控交易对，可改为 BTC-USDT
+INST_ID = "BTC-USDT"       # 监控交易对，可改为 BTC-USDT
 BAR = "15m"                # 建议与 GitHub Actions 定时频率保持一致（如 15m / 1H）
 
 # 从环境变量读取（GitHub Actions Secrets / 本地 run_monitor.bat 都会设置）
